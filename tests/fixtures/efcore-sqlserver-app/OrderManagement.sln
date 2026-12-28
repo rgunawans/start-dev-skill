@@ -1,0 +1,3 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagement.Api", "src\OrderManagement.Api\OrderManagement.Api.csproj", "{D4F2E8A1-6C12-4F54-A771-9C1B3F880001}"
+EndProject

@@ -1,0 +1,5 @@
+services:
+  admin-api:
+    build: ../apps/admin-api
+  billing-worker:
+    build: ../services/billing-worker

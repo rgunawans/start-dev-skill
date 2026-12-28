@@ -1,0 +1,25 @@
+@page "/products"
+@attribute [Authorize]
+@inject InventoryPortal.Web.Services.ProductService ProductService
+
+<h1>Products</h1>
+@if (_products is null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <table>
+        <tbody>
+            @foreach (var item in _products)
+            {
+                <tr><td>@item.Sku</td><td>@item.Name</td><td>@item.StockQuantity</td><td>@item.FinalPrice</td></tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<InventoryPortal.Web.Services.ProductSummary>? _products;
+    protected override async Task OnInitializedAsync() => _products = await ProductService.GetProductsAsync(null, false);
+}

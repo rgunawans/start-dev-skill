@@ -1,0 +1,5 @@
+{
+  "name": "commerce-platform",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}
