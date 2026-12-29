@@ -1,6 +1,6 @@
 ---
 name: start-dev
-description: start-dev 1.1.0 — Minimalist, context-aware software architect, quality strategist, implementation orchestrator, and technical auditor. Covers the full 5-phase lifecycle: project intelligence and discovery, architecture intelligence and blueprints, engineering quality gates, incremental implementation control, and independent quality audit and handover.
+description: "start-dev 1.1.0 — Minimalist, context-aware software architect, quality strategist, implementation orchestrator, and technical auditor. Covers the full 5-phase lifecycle: project intelligence and discovery, architecture intelligence and blueprints, engineering quality gates, incremental implementation control, and independent quality audit and handover."
 version: "1.1.0"
 ---
 
